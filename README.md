@@ -1,6 +1,7 @@
 # Cancer Vision AI
 
 A Streamlit research prototype for individual histopathology image-patch classification using the user's trained ResNet-50 checkpoint and Grad-CAM.
+<img width="2442" height="1175" alt="image" src="https://github.com/user-attachments/assets/e6b6524b-3863-4c54-aabb-9ef3ecbbb599" />
 
 ## Project files
 
